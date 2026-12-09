@@ -17,6 +17,12 @@ def parse_args():
         default=".",
         help="Output directory for the result CSV (default: current directory)"
     )
+    parser.add_argument(
+        "-n", "--normalized",
+        action="store_true",
+        default=False,
+        help="Normalize output values using 100*x/(100-y)"
+    )
     return parser.parse_args()
 
 
@@ -134,8 +140,25 @@ def compute_averages(files: list[Path]) -> list[dict]:
     return results
 
 
-def write_output(results: list[dict], output_path_line: Path, output_path_branch: Path):
+def normalize(x, y) -> float | str:
+    """Apply normalization formula: 100 * x / (100 - y).
+    Returns N/A if any input is N/A or if (100 - y) == 0."""
+    if x == "N/A" or y == "N/A":
+        return "N/A"
+    try:
+        denominator = 100 - float(y)
+        if denominator == 0:
+            return "N/A"
+        return round(100 * float(x) / denominator, 2)
+    except (ValueError, TypeError):
+        return "N/A"
+
+
+def write_output(results: list[dict], output_path_line: Path, output_path_branch: Path, normalized: bool = False):
     """Write two output CSV files: one for lines and one for branches."""
+
+    line_col_e   = "Avg Coverage Normalized Gain Lines (%)"   if normalized else "Avg Coverage Gain Lines (%)"
+    branch_col_e = "Avg Coverage Normalized Gain Branches (%)" if normalized else "Avg Coverage Gain Branches (%)"
 
     # For the line file: col A = AVG line coverage independent
     fieldnames_line = [
@@ -143,7 +166,7 @@ def write_output(results: list[dict], output_path_line: Path, output_path_branch
         "Source Implementation",
         "Target Implementation",
         "Warnings",
-        "Avg Coverage Gain Lines (%)",
+        line_col_e,
     ]
 
     # For the branch file: col A = AVG branch coverage independent
@@ -152,18 +175,29 @@ def write_output(results: list[dict], output_path_line: Path, output_path_branch
         "Source Implementation",
         "Target Implementation",
         "Warnings",
-        "Avg Coverage Gain Branches (%)",
+        branch_col_e,
     ]
+
+    def apply_normalization(rows, x_key, y_key, out_key):
+        normalized_rows = []
+        for row in rows:
+            row = dict(row)
+            row[out_key] = normalize(row[x_key], row[y_key])
+            normalized_rows.append(row)
+        return normalized_rows
+
+    rows_line   = apply_normalization(results, "Avg Coverage Gain Lines (%)",    "AVG line coverage independent",   line_col_e)   if normalized else results
+    rows_branch = apply_normalization(results, "Avg Coverage Gain Branches (%)", "AVG branch coverage independent", branch_col_e) if normalized else results
 
     with open(output_path_line, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames_line, extrasaction="ignore")
         writer.writeheader()
-        writer.writerows(results)
+        writer.writerows(rows_line)
 
     with open(output_path_branch, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames_branch, extrasaction="ignore")
         writer.writeheader()
-        writer.writerows(results)
+        writer.writerows(rows_branch)
 
 
 def main():
@@ -186,9 +220,10 @@ def main():
     results = compute_averages(files)
     print(f"Found {len(results)} unique (Source, Target) pair(s).")
 
-    output_path_line   = outdir / f"statistics_cov_{args.prefix}_line.csv"
-    output_path_branch = outdir / f"statistics_cov_{args.prefix}_branch.csv"
-    write_output(results, output_path_line, output_path_branch)
+    suffix = "normalized_" if args.normalized else ""
+    output_path_line   = outdir / f"statistics_cov_{suffix}{args.prefix}_line.csv"
+    output_path_branch = outdir / f"statistics_cov_{suffix}{args.prefix}_branch.csv"
+    write_output(results, output_path_line, output_path_branch, normalized=args.normalized)
     print(f"Line output saved to:   {output_path_line.resolve()}")
     print(f"Branch output saved to: {output_path_branch.resolve()}")
 
