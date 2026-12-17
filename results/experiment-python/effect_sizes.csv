@@ -1,0 +1,49 @@
+Experiment,Metric,Cliff's Delta,Cliff's Magnitude,Cohen's d,Cohen's Magnitude
+2,Avg Coverage Gain Branches (%),-0.215278,Small,-0.417010,Small
+2,Avg Coverage Gain Lines (%),0.152412,Small,0.317453,Small
+2,Avg Coverage Normalized Gain Branches (%),-0.141082,Negligible,-0.214599,Small
+2,Avg Coverage Normalized Gain Lines (%),0.293494,Small,0.496937,Small
+2,Number of True Cross Tests Branches,0.310307,Small,0.274160,Small
+2,Number of True Cross Tests Lines,0.583333,Large,0.681151,Medium
+3,Avg Coverage Gain Branches (%),-0.092105,Negligible,-0.262124,Small
+3,Avg Coverage Gain Lines (%),0.263523,Small,0.457514,Small
+3,Avg Coverage Normalized Gain Branches (%),-0.042398,Negligible,-0.104164,Negligible
+3,Avg Coverage Normalized Gain Lines (%),0.348684,Medium,0.611414,Medium
+3,Number of True Cross Tests Branches,0.362208,Medium,0.359626,Small
+3,Number of True Cross Tests Lines,0.606725,Large,0.874233,Large
+4,Avg Coverage Gain Branches (%),-0.181287,Small,-0.341870,Small
+4,Avg Coverage Gain Lines (%),0.202120,Small,0.363686,Small
+4,Avg Coverage Normalized Gain Branches (%),-0.111111,Negligible,-0.203923,Small
+4,Avg Coverage Normalized Gain Lines (%),0.307749,Small,0.499107,Small
+4,Number of True Cross Tests Branches,0.361111,Medium,0.371777,Small
+4,Number of True Cross Tests Lines,0.619152,Large,0.907120,Large
+5,Avg Coverage Gain Branches (%),-0.073099,Negligible,-0.171956,Negligible
+5,Avg Coverage Gain Lines (%),0.290570,Small,0.468427,Small
+5,Avg Coverage Normalized Gain Branches (%),-0.003289,Negligible,-0.044330,Negligible
+5,Avg Coverage Normalized Gain Lines (%),0.357822,Medium,0.578168,Medium
+5,Number of True Cross Tests Branches,0.386696,Medium,0.602923,Medium
+5,Number of True Cross Tests Lines,0.609284,Large,1.096410,Large
+6,Avg Coverage Gain Branches (%),-0.196637,Small,-0.250539,Small
+6,Avg Coverage Gain Lines (%),0.256944,Small,0.420880,Small
+6,Avg Coverage Normalized Gain Branches (%),-0.082602,Negligible,-0.129907,Negligible
+6,Avg Coverage Normalized Gain Lines (%),0.346491,Medium,0.536553,Medium
+6,Number of True Cross Tests Branches,0.389620,Medium,0.688992,Medium
+6,Number of True Cross Tests Lines,0.624635,Large,1.128255,Large
+8,Avg Coverage Gain Branches (%),-0.024854,Negligible,-0.127131,Negligible
+8,Avg Coverage Gain Lines (%),0.324927,Small,0.503868,Medium
+8,Avg Coverage Normalized Gain Branches (%),0.016082,Negligible,-0.020209,Negligible
+8,Avg Coverage Normalized Gain Lines (%),0.375000,Medium,0.608570,Medium
+8,Number of True Cross Tests Branches,0.408991,Medium,0.616893,Medium
+8,Number of True Cross Tests Lines,0.611842,Large,1.073146,Large
+10,Avg Coverage Gain Branches (%),-0.014254,Negligible,-0.189551,Negligible
+10,Avg Coverage Gain Lines (%),0.284357,Small,0.438389,Small
+10,Avg Coverage Normalized Gain Branches (%),0.014620,Negligible,-0.094743,Negligible
+10,Avg Coverage Normalized Gain Lines (%),0.311769,Small,0.529369,Medium
+10,Number of True Cross Tests Branches,0.255848,Small,0.473492,Small
+10,Number of True Cross Tests Lines,0.584430,Large,0.956550,Large
+20,Avg Coverage Gain Branches (%),-0.117690,Negligible,-0.169360,Negligible
+20,Avg Coverage Gain Lines (%),0.261696,Small,0.439689,Small
+20,Avg Coverage Normalized Gain Branches (%),-0.066520,Negligible,-0.086267,Negligible
+20,Avg Coverage Normalized Gain Lines (%),0.345760,Medium,0.509073,Medium
+20,Number of True Cross Tests Branches,0.308480,Small,0.800193,Large
+20,Number of True Cross Tests Lines,0.556652,Large,1.250133,Large

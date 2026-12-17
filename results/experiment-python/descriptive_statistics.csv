@@ -1,0 +1,145 @@
+Experiment,Metric,Group,N,Mean,SD,Median
+2,Avg Coverage Gain Branches (%),All,240,10.033667,2.308935,10.360000
+2,Avg Coverage Gain Branches (%),Without,228,10.081711,2.292150,10.390000
+2,Avg Coverage Gain Branches (%),With,12,9.120833,2.540220,10.360000
+2,Avg Coverage Gain Lines (%),All,240,3.388792,1.714974,3.350000
+2,Avg Coverage Gain Lines (%),Without,228,3.361579,1.722098,3.340000
+2,Avg Coverage Gain Lines (%),With,12,3.905833,1.547969,4.630000
+2,Avg Coverage Normalized Gain Branches (%),All,240,27.125250,6.077519,27.380000
+2,Avg Coverage Normalized Gain Branches (%),Without,228,27.190526,6.108557,27.590000
+2,Avg Coverage Normalized Gain Branches (%),With,12,25.885000,5.542778,27.110000
+2,Avg Coverage Normalized Gain Lines (%),All,240,25.035417,11.030910,24.420000
+2,Avg Coverage Normalized Gain Lines (%),Without,228,24.762368,11.112653,24.340000
+2,Avg Coverage Normalized Gain Lines (%),With,12,30.223333,8.030118,30.460000
+2,Number of True Cross Tests Branches,All,240,9.121833,2.200002,9.835000
+2,Number of True Cross Tests Branches,Without,228,9.091667,2.244193,9.780000
+2,Number of True Cross Tests Branches,With,12,9.695000,0.921900,10.000000
+2,Number of True Cross Tests Lines,All,240,8.126917,2.416336,9.560000
+2,Number of True Cross Tests Lines,Without,228,8.045351,2.443886,9.560000
+2,Number of True Cross Tests Lines,With,12,9.676667,0.921050,10.000000
+3,Avg Coverage Gain Branches (%),All,240,7.720875,2.023871,8.205000
+3,Avg Coverage Gain Branches (%),Without,228,7.747412,1.997753,8.165000
+3,Avg Coverage Gain Branches (%),With,12,7.216667,2.518753,8.645000
+3,Avg Coverage Gain Lines (%),All,240,2.396750,1.536168,2.210000
+3,Avg Coverage Gain Lines (%),Without,228,2.361711,1.535243,2.200000
+3,Avg Coverage Gain Lines (%),With,12,3.062500,1.457396,3.875000
+3,Avg Coverage Normalized Gain Branches (%),All,240,22.291750,5.725211,22.835000
+3,Avg Coverage Normalized Gain Branches (%),Without,228,22.321623,5.699324,22.750000
+3,Avg Coverage Normalized Gain Branches (%),With,12,21.724167,6.441358,24.015000
+3,Avg Coverage Normalized Gain Lines (%),All,240,18.462667,10.843221,16.990000
+3,Avg Coverage Normalized Gain Lines (%),Without,228,18.133421,10.839829,16.930000
+3,Avg Coverage Normalized Gain Lines (%),With,12,24.718333,9.211078,25.490000
+3,Number of True Cross Tests Branches,All,240,8.533208,2.207575,9.000000
+3,Number of True Cross Tests Branches,Without,228,8.493553,2.230361,8.890000
+3,Number of True Cross Tests Branches,With,12,9.286667,1.605521,10.000000
+3,Number of True Cross Tests Lines,All,240,6.765250,2.948956,8.110000
+3,Number of True Cross Tests Lines,Without,228,6.638377,2.947502,8.000000
+3,Number of True Cross Tests Lines,With,12,9.175833,1.729479,10.000000
+4,Avg Coverage Gain Branches (%),All,240,7.699458,2.383677,8.345000
+4,Avg Coverage Gain Branches (%),Without,228,7.740175,2.369920,8.310000
+4,Avg Coverage Gain Branches (%),With,12,6.925833,2.619301,8.535000
+4,Avg Coverage Gain Lines (%),All,240,2.486708,1.598286,2.245000
+4,Avg Coverage Gain Lines (%),Without,228,2.457675,1.601369,2.220000
+4,Avg Coverage Gain Lines (%),With,12,3.038333,1.494571,3.895000
+4,Avg Coverage Normalized Gain Branches (%),All,240,23.580625,7.230545,24.715000
+4,Avg Coverage Normalized Gain Branches (%),Without,228,23.654430,7.235334,24.595000
+4,Avg Coverage Normalized Gain Branches (%),With,12,22.178333,7.303841,25.425000
+4,Avg Coverage Normalized Gain Lines (%),All,240,21.569083,12.669436,19.810000
+4,Avg Coverage Normalized Gain Lines (%),Without,228,21.254123,12.699589,19.325000
+4,Avg Coverage Normalized Gain Lines (%),With,12,27.553333,10.871895,29.985000
+4,Number of True Cross Tests Branches,All,240,8.368375,2.236978,8.890000
+4,Number of True Cross Tests Branches,Without,228,8.326842,2.252060,8.780000
+4,Number of True Cross Tests Branches,With,12,9.157500,1.829417,10.000000
+4,Number of True Cross Tests Lines,All,240,6.500250,3.115453,8.000000
+4,Number of True Cross Tests Lines,Without,228,6.361360,3.109199,7.890000
+4,Number of True Cross Tests Lines,With,12,9.139167,1.842525,10.000000
+5,Avg Coverage Gain Branches (%),All,240,5.842792,1.881533,6.420000
+5,Avg Coverage Gain Branches (%),Without,228,5.858991,1.867456,6.410000
+5,Avg Coverage Gain Branches (%),With,12,5.535000,2.200510,6.930000
+5,Avg Coverage Gain Lines (%),All,240,1.799000,1.307818,1.420000
+5,Avg Coverage Gain Lines (%),Without,228,1.768465,1.306702,1.415000
+5,Avg Coverage Gain Lines (%),With,12,2.379167,1.240795,3.115000
+5,Avg Coverage Normalized Gain Branches (%),All,240,19.361667,6.279604,20.285000
+5,Avg Coverage Normalized Gain Branches (%),Without,228,19.375614,6.258323,20.185000
+5,Avg Coverage Normalized Gain Branches (%),With,12,19.096667,6.960158,22.255000
+5,Avg Coverage Normalized Gain Lines (%),All,240,17.190667,11.986202,14.380000
+5,Avg Coverage Normalized Gain Lines (%),Without,228,16.846184,11.978783,14.365000
+5,Avg Coverage Normalized Gain Lines (%),With,12,23.735833,10.545407,26.085000
+5,Number of True Cross Tests Branches,All,240,7.099708,2.301145,7.000000
+5,Number of True Cross Tests Branches,Without,228,7.030789,2.287945,6.890000
+5,Number of True Cross Tests Branches,With,12,8.409167,2.248941,9.560000
+5,Number of True Cross Tests Lines,All,240,5.153875,3.135048,5.890000
+5,Number of True Cross Tests Lines,Without,228,4.986404,3.085645,5.890000
+5,Number of True Cross Tests Lines,With,12,8.335833,2.331810,9.560000
+6,Avg Coverage Gain Branches (%),All,240,5.347292,1.955144,6.070000
+6,Avg Coverage Gain Branches (%),Without,228,5.371798,1.951993,6.050000
+6,Avg Coverage Gain Branches (%),With,12,4.881667,2.043321,6.140000
+6,Avg Coverage Gain Lines (%),All,240,1.635208,1.235946,1.180000
+6,Avg Coverage Gain Lines (%),Without,228,1.609254,1.238123,1.170000
+6,Avg Coverage Gain Lines (%),With,12,2.128333,1.129625,2.775000
+6,Avg Coverage Normalized Gain Branches (%),All,240,18.214667,6.724853,20.000000
+6,Avg Coverage Normalized Gain Branches (%),Without,228,18.258421,6.733001,19.895000
+6,Avg Coverage Normalized Gain Branches (%),With,12,17.383333,6.802837,20.465000
+6,Avg Coverage Normalized Gain Lines (%),All,240,16.342625,11.961553,12.735000
+6,Avg Coverage Normalized Gain Lines (%),Without,228,16.023246,11.976767,12.530000
+6,Avg Coverage Normalized Gain Lines (%),With,12,22.410833,10.309466,24.365000
+6,Number of True Cross Tests Branches,All,240,6.255750,2.499165,6.000000
+6,Number of True Cross Tests Branches,Without,228,6.170439,2.459634,5.780000
+6,Number of True Cross Tests Branches,With,12,7.876667,2.800322,9.330000
+6,Number of True Cross Tests Lines,All,240,4.390125,3.272410,4.330000
+6,Number of True Cross Tests Lines,Without,228,4.210526,3.195276,4.055000
+6,Number of True Cross Tests Lines,With,12,7.802500,2.933559,9.330000
+8,Avg Coverage Gain Branches (%),All,240,5.462042,2.097097,6.200000
+8,Avg Coverage Gain Branches (%),Without,228,5.475395,2.087419,6.190000
+8,Avg Coverage Gain Branches (%),With,12,5.208333,2.357857,6.640000
+8,Avg Coverage Gain Lines (%),All,240,1.612917,1.341440,1.185000
+8,Avg Coverage Gain Lines (%),Without,228,1.579254,1.338865,1.180000
+8,Avg Coverage Gain Lines (%),With,12,2.252500,1.278964,3.030000
+8,Avg Coverage Normalized Gain Branches (%),All,240,18.628917,7.177510,20.425000
+8,Avg Coverage Normalized Gain Branches (%),Without,228,18.636184,7.160429,20.240000
+8,Avg Coverage Normalized Gain Branches (%),With,12,18.490833,7.825080,22.030000
+8,Avg Coverage Normalized Gain Lines (%),All,240,16.331292,13.337554,12.550000
+8,Avg Coverage Normalized Gain Lines (%),Without,228,15.928158,13.300904,12.165000
+8,Avg Coverage Normalized Gain Lines (%),With,12,23.990833,12.117729,26.910000
+8,Number of True Cross Tests Branches,All,240,7.115208,2.522560,6.890000
+8,Number of True Cross Tests Branches,Without,228,7.037939,2.495088,6.890000
+8,Number of True Cross Tests Branches,With,12,8.583333,2.703934,10.000000
+8,Number of True Cross Tests Lines,All,240,4.961292,3.511963,5.440000
+8,Number of True Cross Tests Lines,Without,228,4.777456,3.450146,5.440000
+8,Number of True Cross Tests Lines,With,12,8.454167,2.885602,10.000000
+10,Avg Coverage Gain Branches (%),All,240,5.515250,2.159871,6.500000
+10,Avg Coverage Gain Branches (%),Without,228,5.535746,2.122266,6.490000
+10,Avg Coverage Gain Branches (%),With,12,5.125833,2.870193,6.890000
+10,Avg Coverage Gain Lines (%),All,240,1.715083,1.442059,1.385000
+10,Avg Coverage Gain Lines (%),Without,228,1.683553,1.439781,1.380000
+10,Avg Coverage Gain Lines (%),With,12,2.314167,1.411366,3.200000
+10,Avg Coverage Normalized Gain Branches (%),All,240,19.178917,7.575066,21.190000
+10,Avg Coverage Normalized Gain Branches (%),Without,228,19.214868,7.457902,21.150000
+10,Avg Coverage Normalized Gain Branches (%),With,12,18.495833,9.920162,24.155000
+10,Avg Coverage Normalized Gain Lines (%),All,240,17.108583,14.283818,14.545000
+10,Avg Coverage Normalized Gain Lines (%),Without,228,16.732237,14.246015,14.230000
+10,Avg Coverage Normalized Gain Lines (%),With,12,24.259167,13.642471,28.595000
+10,Number of True Cross Tests Branches,All,240,6.752500,2.226633,6.780000
+10,Number of True Cross Tests Branches,Without,228,6.699956,2.201095,6.780000
+10,Number of True Cross Tests Branches,With,12,7.750833,2.568574,9.000000
+10,Number of True Cross Tests Lines,All,240,4.532958,3.588784,5.780000
+10,Number of True Cross Tests Lines,Without,228,4.364605,3.558322,5.780000
+10,Number of True Cross Tests Lines,With,12,7.731667,2.606470,9.000000
+20,Avg Coverage Gain Branches (%),All,240,3.283000,1.534065,3.895000
+20,Avg Coverage Gain Branches (%),Without,228,3.296009,1.522605,3.880000
+20,Avg Coverage Gain Branches (%),With,12,3.035833,1.794433,4.290000
+20,Avg Coverage Gain Lines (%),All,240,0.923750,0.873022,0.480000
+20,Avg Coverage Gain Lines (%),Without,228,0.904605,0.869914,0.455000
+20,Avg Coverage Gain Lines (%),With,12,1.287500,0.889547,1.870000
+20,Avg Coverage Normalized Gain Branches (%),All,240,12.700958,6.040078,14.125000
+20,Avg Coverage Normalized Gain Branches (%),Without,228,12.727061,5.996405,13.990000
+20,Avg Coverage Normalized Gain Branches (%),With,12,12.205000,7.096800,16.270000
+20,Avg Coverage Normalized Gain Lines (%),All,240,10.827792,10.340501,6.090000
+20,Avg Coverage Normalized Gain Lines (%),Without,228,10.565658,10.288313,5.580000
+20,Avg Coverage Normalized Gain Lines (%),With,12,15.808333,10.506086,19.080000
+20,Number of True Cross Tests Branches,All,240,4.380625,2.762289,3.440000
+20,Number of True Cross Tests Branches,Without,228,4.271535,2.707251,3.440000
+20,Number of True Cross Tests Branches,With,12,6.453333,3.098831,8.110000
+20,Number of True Cross Tests Lines,All,240,2.915542,3.032530,1.890000
+20,Number of True Cross Tests Lines,Without,228,2.732325,2.917594,1.670000
+20,Number of True Cross Tests Lines,With,12,6.396667,3.198353,8.110000
